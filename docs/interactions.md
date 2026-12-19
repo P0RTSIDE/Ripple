@@ -47,7 +47,7 @@ Platinum food makes an invulnerable glowing fish. Apex predators never hunt, spe
 Grower food gives a large size surge and raises the size ceiling. Used for giant endings and for outgrowing apex threats.
 
 ### Sword trait
-Inherited when a fish (or tamed / hero apex) eats a wild swordfish. The bill spears prey while swimming; trophies stay stacked on the bill. Peaceful (normal) sword fish slowly eat speared trophies while swimming, the same way a wild swordfish digests its catch, instead of growing all at once on the hit. Heroes, evil fish, and monsters still take their growth on the spear. Size gates: pond fish (including large golden, evil, and monster fish) need hunter size at least about 95 percent of prey size; wild crocs, swordfish, octopus, shark, and orca need the hunter to be strictly larger. Sword-bearers do not spear platinum, rainbow, hero or tamed allies, or already-dead prey. Heroes and peaceful sword-bearers spear golden, evil, monster, and eligible apex; evil and monster sword-bearers can also spear ordinary smaller pond fish. Spearing a wild croc still makes a non-hero into a monster (heroes just grow). Spearing a wild night predator still grants the matching trait. Spearing a shark or orca uses the same endings as eating them.
+Inherited when a fish (or tamed / hero apex) eats a wild swordfish. The bill spears prey while swimming; trophies stay stacked on the bill. Peaceful (normal) sword fish slowly eat speared trophies while swimming, the same way a wild swordfish digests its catch. Heroes, evil fish, and monsters still take their growth on the spear. Size gates: pond fish (including large golden, evil, and monster fish) need hunter size at least about 95 percent of prey size; wild crocs, swordfish, octopus, shark, and orca need the hunter to be strictly larger. Sword-bearers do not spear platinum, rainbow, hero or tamed allies, or already-dead prey. Heroes and peaceful sword-bearers spear golden, evil, monster, and eligible apex; evil and monster sword-bearers can also spear ordinary smaller pond fish. Spearing a wild croc still makes a non-hero into a monster (heroes just grow). Spearing a wild night predator still grants the matching trait. Spearing a shark or orca uses the same endings as eating them.
 
 ## Apex visitors
 
@@ -61,7 +61,7 @@ Night replacements for crocs. Harder to tame (about 40 pets or a longer stroke).
 When the last countable fish remains in day mode, a shark enters. It hunts ordinary fish. Petting makes it belly-roll. Heroes, monsters, and rainbows that outsize it can eat it (monster: POV ending; rainbow: victory exit). Platinum is ignored.
 
 ### Orca (night, last fish)
-Night last-fish visitor, much larger than the day shark. Same role as the shark for endings, but eating it starts the orca feast instead of the POV choke. Swordfish and octopus can only spear or wrap it when they are strictly larger than the orca.
+Night last-fish visitor, much larger than the day shark. Same role as the shark for endings. Eating it starts the orca feast. Swordfish and octopus can only spear or wrap it when they are strictly larger than the orca.
 
 ### Whale
 Rare visitor. Swallows fish it swims over (not platinum, and not heroes large enough to hunt it). If it has eaten someone, a large hero can hunt it for the one-shot remorse ending. A wild octopus alone can summon an octopus-whale fight.
@@ -75,7 +75,7 @@ Background pond life when frogs looks are on. Pet a frog enough and it befriends
 A rare bullfrog can roll in while frogs are present. It hunts smaller frogs and tadpoles. Smaller frogs flee when it gets close. A befriended frog that outgrows the bullfrog can eat it back. Bullfrog feast and bullfrog defeat are their own endings (not the hero frog burst).
 
 ### Helpers (pacifists)
-Friendly visitors that gift food and calm the pond instead of hunting. The pond axolotl will not eat the gifts it drops, but it still eats food you throw. Golden food freezes a helper into gold while keeping its helper shape, with a gold sheen. Hold right click on a settled gold helper to collect it. Gold helpers pay 4 times the usual size-based gold award for a pond fish of the same size.
+Friendly visitors that gift food and calm the pond. The pond axolotl will not eat the gifts it drops, but it still eats food you throw. Golden food freezes a helper into gold while keeping its helper shape, with a gold sheen. Hold right click on a settled gold helper to collect it. Gold helpers pay 4 times the usual size-based gold award for a pond fish of the same size.
 
 ## Food types
 
@@ -115,7 +115,7 @@ Hats unlock separately in Looks for 5 gold and put little hats on fish.
 ### Fish picker details
 - Modes are mutually exclusive with net and catcher.
 - Lift threshold: commons lift out of the water below size about 96. Exotic visitors lift below about 120. Mid-size apex (crocs, octopus, mantle, serpent, day shark) also lift below about 120.
-- Heavier bodies (large grown fish, swordfish, orca, prism shark, and other oversized apex) drag strongly through the water instead of flying.
+- Heavier bodies (large grown fish, swordfish, orca, prism shark, and other oversized apex) drag strongly through the water.
 - Wild and tamed apex can both be picked up. Crystal serpent and crystal mantle count too.
 - Exotic fish stay pickable even when wild and evil.
 - Rainbow fish cannot be picked or dragged (use the catcher).

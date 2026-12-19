@@ -25948,16 +25948,16 @@ const REGISTRY_RARE_META = [
 ];
 
 const REGISTRY_HELPER_TIP = {
-    nurse: "Gentle shark cousin. Feeds the pond and softens danger instead of hunting.",
+    nurse: "Gentle shark cousin. Feeds the pond and softens danger.",
     beluga: "Moon beluga. A calm night helper that gifts and soothes.",
     singer: "Song whale. Slow, musical helper that lifts the mood of the pond.",
     lotus: "Softshell counterpart to the crocodile. Spreads calm and gifts.",
     axolotl: "Pond axolotl. A soft frog-cousin salamander with feathery gills. Friendly and gift-giving.",
-    ribbon: "Ribbon sail. Swordfish counterpart that helps rather than spears.",
+    ribbon: "Ribbon sail. Swordfish counterpart that helps the pond.",
     garden: "Garden octopus. Tends the pond with soft arms and gifts.",
     lumen: "Lumen bloom. Crystal mantle counterpart with soft light gifts.",
     shard: "Shard nurse. Crystal shark counterpart that nurses the depths.",
-    prism: "Prism softshell. Serpent counterpart that gifts instead of hunting.",
+    prism: "Prism softshell. Serpent counterpart that gifts the pond.",
 };
 
 const REGISTRY_GUARDIAN_TIP = {
@@ -25995,9 +25995,9 @@ const REGISTRY_ELEMENT_META = [
     { id: "elem:teapot", source: "plant", kind: "teapot", label: "Teapot", color: "#c8b498", tip: "A small teapot ornament. Another uncommon green-food piece." },
     { id: "elem:coral", source: "plant", kind: "coral", label: "Coral", color: "#d87898", tip: "Branching coral on the bed. A fantasy ornament from green food." },
     { id: "elem:woodenfish", source: "plant", kind: "woodenfish", label: "Wooden fish", color: "#b88850", tip: "A carved wooden fish. A rare green-food roll, and it stays until restock." },
-    { id: "elem:lotus", source: "plant", kind: "lotus", label: "Lotus", color: "#e0b4a0", tip: "A flowering pad with a pale bloom. Grown from green food, not the usual lily pads." },
+    { id: "elem:lotus", source: "plant", kind: "lotus", label: "Lotus", color: "#e0b4a0", tip: "A flowering pad with a pale bloom. Grown from green food." },
     { id: "elem:lily", source: "plant", kind: "lily", label: "Lily plant", color: "#6a9a58", tip: "A planted lily grown from green food. Broader than the usual floating pads, and it has no lotus bloom." },
-    { id: "elem:reed", source: "plant", kind: "reed", label: "Reed tuft", color: "#4a7a48", tip: "A small reed clump grown from green food, out in the water rather than along the bank." },
+    { id: "elem:reed", source: "plant", kind: "reed", label: "Reed tuft", color: "#4a7a48", tip: "A small reed clump grown from green food, out in the water." },
     { id: "elem:cattail", source: "plant", kind: "cattail", label: "Cattail tuft", color: "#6a5a38", tip: "A short cattail grown from green food. Brown seed head on a few stems, away from the bank." },
     { id: "elem:weed", source: "plant", kind: "weed", label: "Weed tuft", color: "#3a8250", tip: "A tuft of underwater weed. Soft fronds that sway on the bed." },
     { id: "elem:moss", source: "plant", kind: "moss", label: "Moss pebble", color: "#4a6a48", tip: "A small mossy stone left by green food. Soft green sits on a pebble on the bed." },
@@ -26087,7 +26087,7 @@ function getRegistryCatalog() {
             group: "helpers",
             label: registryPrettyName(m.label || kind),
             color: (pal && pal.body) || "#9ec4b4",
-            tip: REGISTRY_HELPER_TIP[kind] || "A pacifist helper. Gifts and auras instead of hunting.",
+            tip: REGISTRY_HELPER_TIP[kind] || "A pacifist helper. Gifts and auras.",
             previewPac: kind,
         });
     }
