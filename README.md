@@ -73,7 +73,7 @@ Window rain drawing is inspired by [SardineFish/raindrop-fx](https://github.com/
 
 ## Saves and privacy
 
-Progress saving is optional and stays in the browser. A save file can be downloaded or uploaded. This project does not store progress on a server.
+Progress saving is optional and stays in the browser. A save file can be downloaded or uploaded. Progress stays on the visitor's device.
 
 ## License
 
